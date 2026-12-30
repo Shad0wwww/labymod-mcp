@@ -1,0 +1,7 @@
+# Indeholder adgangen til bridgen
+claude-bridge.jar
+bridge.json
+*.pem
+config.json
+
+__pycache__/

@@ -1,0 +1,22 @@
+{
+  "claudebridge": {
+    "settings": {
+      "name": "Claude Bridge",
+      "enabled": {
+        "name": "Enabled"
+      },
+      "allowControl": {
+        "name": "Allow control",
+        "description": "Claude may chat, walk, look and click. When off, Claude can only read status and reconnect."
+      },
+      "autoReconnect": {
+        "name": "Reconnect automatically",
+        "description": "Reconnects after a kick, such as a restart. Not after a ban or when you leave yourself."
+      },
+      "rejoinCommand": {
+        "name": "Command after joining",
+        "description": "For example /server skygen if you land in a lobby. Leave empty if not needed."
+      }
+    }
+  }
+}

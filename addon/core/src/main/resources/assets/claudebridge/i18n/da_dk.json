@@ -1,0 +1,22 @@
+{
+  "claudebridge": {
+    "settings": {
+      "name": "Claude Bridge",
+      "enabled": {
+        "name": "Slået til"
+      },
+      "allowControl": {
+        "name": "Tillad styring",
+        "description": "Claude må skrive i chatten, gå, kigge og klikke. Slået fra kan Claude kun se status og forbinde igen."
+      },
+      "autoReconnect": {
+        "name": "Forbind automatisk igen",
+        "description": "Forbinder igen, når du bliver smidt af, fx ved en genstart. Ikke ved ban, eller hvis du selv forlader serveren."
+      },
+      "rejoinCommand": {
+        "name": "Kommando efter forbindelse",
+        "description": "Fx /server skygen, hvis du lander i en lobby. Lad feltet stå tomt, hvis du ikke skal bruge det."
+      }
+    }
+  }
+}
